@@ -1,2 +1,2 @@
 ### Welcome to the FreeLSD wiki homepage.
-Hope you enjoy your stay :)
+See [Compilation](../Compilation) on how to compile FreeLSD from scratch.
